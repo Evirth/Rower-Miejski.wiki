@@ -34,7 +34,7 @@
   * Klasy
 
 # Linki z przykładami
-* W razie wątpliwości pytać śmiało pytać innych
+* W razie wątpliwości śmiało pytać innych
 * Konwencje kodowania (https://docs.microsoft.com/en-us/dotnet/articles/csharp/programming-guide/inside-a-program/coding-conventions)
 * Nazewnictwo (https://msdn.microsoft.com/en-us/library/x2dbyw72(v=vs.71).aspx)
 * Jeszcze jeden przykład (http://www.dofactory.com/reference/csharp-coding-standards)
