@@ -25,7 +25,7 @@
   * Pola prywatne wraz z podreśleniem na początku (np. `private int _myPrivateValue`)
 
 # Java
-* Tu z kolei głównie używa się camelCase
+* Tu z kolei głównie używa się **camelCase**
 * Interfejsy bez `I` na początku (np. `interface FilesManagmentService`)
 * Klamry stawiać w tych samych liniach, jak podpowiada Android Studio - **tak**, w ten sposób `public int bestMethodEvaa(int parameter, string someName) {`
 * Stałe z wielkich liter oddzielane podkreśleniem (np. `static final int MIN_WIDTH = 4;`)
