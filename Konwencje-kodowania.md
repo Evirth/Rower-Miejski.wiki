@@ -10,7 +10,7 @@
 * Klamry stawiać w nowych liniach - **nie** w ten sposób `public int BestMethodEvaa(int parameter, string someName) {`
 * Nie nadużywać typu `var` - jak już stosować to tylko dla oczywistych typów
 * ReSharper zawsze spoko - jednak nie traktować go jako wyrocznię
-* Nie instalować nowych nuggetów bez uzgodnienia tego z przynajmniej częściom zespołu
+* Nie instalować nowych nuggetów bez uzgodnienia tego z przynajmniej częścią zespołu
 * Ctrl + K, D - Visual Studio automatycznie poprawi formatowanie kodu
   ### PascalCase
   * Właściwości
